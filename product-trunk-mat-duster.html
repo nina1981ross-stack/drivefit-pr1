@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Коврик багажника Duster — DriveFit">
+  <title>DriveFit</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+</head>
+<body data-title-key="product.back">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">
+        <img src="images/logo.svg" width="150" height="38" alt="DriveFit">
+      </a>
+      <input class="nav-toggle-input" type="checkbox" id="nav-toggle" aria-controls="site-nav">
+      <label class="nav-toggle" for="nav-toggle" data-i18n="nav.menu">Меню</label>
+      <nav class="site-nav" id="site-nav" aria-label="DriveFit">
+        <ul>
+          <li><a href="index.html"><span data-i18n="nav.home">Главная</span></a></li><li><a href="catalog.html" aria-current="page"><span data-i18n="nav.catalog">Каталог</span></a></li><li><a href="compare.html"><span data-i18n="nav.compare">Сравнение</span> <span class="compare-count" hidden>0</span></a></li><li><a href="cart.html"><span data-i18n="nav.cart">Корзина</span> <span class="cart-count" hidden>0</span></a></li><li><a href="contacts.html"><span data-i18n="nav.contacts">Контакты</span></a></li><li><a href="login.html" data-nav-auth><span data-i18n="nav.login">Вход</span></a></li>
+        </ul>
+      </nav>
+      <div class="lang-switch" role="group" data-i18n-aria="lang.group">
+        <button class="lang-btn" type="button" data-set-lang="ru" aria-pressed="true">RU</button>
+        <button class="lang-btn" type="button" data-set-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </header>
+  <main>
+
+    <article class="container page-hero" data-product-slug="trunk-mat-duster">
+      <p class="page-intro"><a href="catalog.html" data-i18n="product.crumb">Каталог</a> / <span data-field="crumb">trunk</span></p>
+      <h1 class="page-title" data-field="title">Коврик багажника Duster</h1>
+      <div class="product-layout">
+        <div class="product-gallery">
+          <img data-field-img src="images/products/trunk-duster.jpg" alt="Коврик багажника Renault Duster с бортами" width="960" height="640">
+        </div>
+        <div>
+          <div class="product-card__meta">
+            <span class="tag" data-field="model">Renault Duster</span>
+            <span class="tag tag-muted" data-field="category"></span>
+          </div>
+          <p class="price" data-field="price">2590 ₽</p>
+          <p data-field="description">Коврик с бортом повторяет пол багажника Renault Duster и закрывает нишу запаски, если колесо не стоит в ней.</p>
+          <table class="specs">
+            <caption class="sr-only" data-field="title">Коврик багажника Duster</caption>
+            <tbody>
+              <tr><th scope="row" data-i18n="spec.brand">Марка</th><td data-field="brand"></td></tr>
+              <tr><th scope="row" data-i18n="spec.model">Модель</th><td data-field="modelName"></td></tr>
+              <tr><th scope="row" data-i18n="spec.category">Категория</th><td data-field="category"></td></tr>
+              <tr><th scope="row" data-i18n="spec.material">Материал</th><td data-field="material">ТЭП, борт 3 см</td></tr>
+              <tr><th scope="row" data-i18n="spec.fit">Посадка</th><td data-field="fit">Renault Duster II</td></tr>
+              <tr><th scope="row" data-i18n="spec.warranty">Гарантия</th><td data-field="warranty">12</td></tr>
+              <tr><th scope="row" data-i18n="spec.sku">Артикул</th><td>DF-TRUNK-DUS</td></tr>
+            </tbody>
+          </table>
+          <div class="hero-actions">
+            <button class="btn btn-primary" type="button" data-add-to-cart="16" data-i18n="card.add">В корзину</button>
+            <button class="btn btn-secondary" type="button" data-compare-id="16" data-i18n="card.compare">Сравнить</button>
+            <a class="btn btn-ghost" href="catalog.html"><span data-i18n="product.back">Назад в каталог</span></a>
+          </div>
+          <p id="compare-note" class="field-error" role="status"></p>
+        </div>
+      </div>
+    </article>
+
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p data-i18n="footer.copy">© 2026 DriveFit</p>
+      <nav class="footer-nav" aria-label="DriveFit">
+        <a href="index.html"><span data-i18n="nav.home">Главная</span></a><a href="catalog.html"><span data-i18n="nav.catalog">Каталог</span></a><a href="compare.html"><span data-i18n="nav.compare">Сравнение</span></a><a href="cart.html"><span data-i18n="nav.cart">Корзина</span></a><a href="contacts.html"><span data-i18n="nav.contacts">Контакты</span></a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/currency.js"></script>
+  <script src="js/compare.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/render.js"></script>
+  <script src="js/forms.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

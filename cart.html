@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="DriveFit — корзина и оформление заказа.">
+  <title>DriveFit</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+</head>
+<body data-title-key="cart.title">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">
+        <img src="images/logo.svg" width="150" height="38" alt="DriveFit">
+      </a>
+      <input class="nav-toggle-input" type="checkbox" id="nav-toggle" aria-controls="site-nav">
+      <label class="nav-toggle" for="nav-toggle" data-i18n="nav.menu">Меню</label>
+      <nav class="site-nav" id="site-nav" aria-label="DriveFit">
+        <ul>
+          <li><a href="index.html"><span data-i18n="nav.home">Главная</span></a></li><li><a href="catalog.html"><span data-i18n="nav.catalog">Каталог</span></a></li><li><a href="compare.html"><span data-i18n="nav.compare">Сравнение</span> <span class="compare-count" hidden>0</span></a></li><li><a href="cart.html" aria-current="page"><span data-i18n="nav.cart">Корзина</span> <span class="cart-count" hidden>0</span></a></li><li><a href="contacts.html"><span data-i18n="nav.contacts">Контакты</span></a></li><li><a href="login.html" data-nav-auth><span data-i18n="nav.login">Вход</span></a></li>
+        </ul>
+      </nav>
+      <div class="lang-switch" role="group" data-i18n-aria="lang.group">
+        <button class="lang-btn" type="button" data-set-lang="ru" aria-pressed="true">RU</button>
+        <button class="lang-btn" type="button" data-set-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </header>
+  <main>
+
+    <section class="container section" id="cart-page-container">
+      <h1 data-i18n="cart.title">Корзина</h1>
+      <div id="cart-empty" hidden>
+        <p data-i18n="cart.empty">Ваша корзина пока пуста.</p>
+        <a class="btn btn-primary" href="catalog.html"><span data-i18n="cart.toCatalog">Перейти в каталог</span></a>
+      </div>
+      <div id="cart-content" hidden>
+        <div class="cart-header-row">
+          <span data-i18n="cart.colProduct">Товар</span>
+          <span data-i18n="cart.colQty">Кол-во</span>
+          <span data-i18n="cart.colSum">Сумма</span>
+          <span></span>
+        </div>
+        <div id="cart-items-list"></div>
+        <div class="cart-footer">
+          <button class="btn btn-ghost" type="button" data-cart-clear data-i18n="cart.clear">Очистить корзину</button>
+          <p class="cart-total"><span data-i18n="cart.total">Итого</span> <strong id="cart-total-price">0</strong></p>
+        </div>
+        <form class="order-form" id="order-form" novalidate>
+          <h2 data-i18n="cart.checkout">Оформление заказа</h2>
+          <div class="field">
+            <label for="order-name" data-i18n="cart.name">Имя</label>
+            <input id="order-name" name="name" type="text" autocomplete="name" required>
+            <span class="field-error" data-error-for="order-name" role="alert"></span>
+          </div>
+          <div class="field">
+            <label for="order-phone" data-i18n="cart.phone">Телефон</label>
+            <input id="order-phone" name="phone" type="tel" autocomplete="tel" required>
+            <span class="field-error" data-error-for="order-phone" role="alert"></span>
+          </div>
+          <div class="field">
+            <label for="order-address" data-i18n="cart.address">Адрес доставки</label>
+            <input id="order-address" name="address" type="text" autocomplete="street-address" required>
+            <span class="field-error" data-error-for="order-address" role="alert"></span>
+          </div>
+          <div class="field">
+            <label for="order-comment" data-i18n="cart.comment">Комментарий</label>
+            <textarea id="order-comment" name="comment" rows="3"></textarea>
+          </div>
+          <button class="btn btn-primary" type="submit" data-i18n="cart.submit">Оформить заказ</button>
+          <p id="order-success" class="form-success" hidden></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p data-i18n="footer.copy">© 2026 DriveFit</p>
+      <nav class="footer-nav" aria-label="DriveFit">
+        <a href="index.html"><span data-i18n="nav.home">Главная</span></a><a href="catalog.html"><span data-i18n="nav.catalog">Каталог</span></a><a href="compare.html"><span data-i18n="nav.compare">Сравнение</span></a><a href="cart.html"><span data-i18n="nav.cart">Корзина</span></a><a href="contacts.html"><span data-i18n="nav.contacts">Контакты</span></a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/currency.js"></script>
+  <script src="js/compare.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/render.js"></script>
+  <script src="js/forms.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

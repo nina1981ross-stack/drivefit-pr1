@@ -1,0 +1,4 @@
+# Подставьте свой домен: Caddy сам получит сертификат Let's Encrypt.
+{$SITE_ADDRESS:localhost} {
+	reverse_proxy app:8000
+}

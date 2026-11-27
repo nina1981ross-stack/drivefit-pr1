@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="DriveFit — магазин автомобильных аксессуаров с подбором по марке и модели.">
+  <title>DriveFit</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+</head>
+<body data-title-key="nav.home">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">
+        <img src="images/logo.svg" width="150" height="38" alt="DriveFit">
+      </a>
+      <input class="nav-toggle-input" type="checkbox" id="nav-toggle" aria-controls="site-nav">
+      <label class="nav-toggle" for="nav-toggle" data-i18n="nav.menu">Меню</label>
+      <nav class="site-nav" id="site-nav" aria-label="DriveFit">
+        <ul>
+          <li><a href="index.html" aria-current="page"><span data-i18n="nav.home">Главная</span></a></li><li><a href="catalog.html"><span data-i18n="nav.catalog">Каталог</span></a></li><li><a href="compare.html"><span data-i18n="nav.compare">Сравнение</span> <span class="compare-count" hidden>0</span></a></li><li><a href="cart.html"><span data-i18n="nav.cart">Корзина</span> <span class="cart-count" hidden>0</span></a></li><li><a href="contacts.html"><span data-i18n="nav.contacts">Контакты</span></a></li><li><a href="login.html" data-nav-auth><span data-i18n="nav.login">Вход</span></a></li>
+        </ul>
+      </nav>
+      <div class="lang-switch" role="group" data-i18n-aria="lang.group">
+        <button class="lang-btn" type="button" data-set-lang="ru" aria-pressed="true">RU</button>
+        <button class="lang-btn" type="button" data-set-lang="en" aria-pressed="false">EN</button>
+      </div>
+    </div>
+  </header>
+  <main>
+
+    <section class="hero container">
+      <div class="hero-copy">
+        <p class="brand-mark">DriveFit</p>
+        <h1 data-i18n="hero.title">Аксессуары под марку и модель вашего автомобиля</h1>
+        <p class="lead" data-i18n="hero.lead">Подберите коврики, чехлы, электронику и защиту кузова так, чтобы деталь совпала с вашим авто — без универсальных «примерно подойдёт».</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="catalog.html"><span data-i18n="hero.catalog">Открыть каталог</span></a>
+          <a class="btn btn-secondary" href="contacts.html"><span data-i18n="hero.contacts">Связаться с нами</span></a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="images/hero.jpg" data-i18n-alt="hero.image" alt="Салон автомобиля с аксессуарами DriveFit" width="960" height="640">
+      </div>
+    </section>
+    <section class="section container" aria-labelledby="featured-title">
+      <div class="section-head">
+        <div>
+          <h2 id="featured-title" data-i18n="home.featured">Подборка недели</h2>
+          <p data-i18n="home.featuredLead">Шесть позиций, которые чаще всего берут вместе с заменой сезонных ковриков.</p>
+        </div>
+        <a class="btn btn-ghost" href="catalog.html"><span data-i18n="home.all">Весь каталог</span></a>
+      </div>
+      <div class="product-grid" id="featured-grid"></div>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p data-i18n="footer.copy">© 2026 DriveFit</p>
+      <nav class="footer-nav" aria-label="DriveFit">
+        <a href="index.html"><span data-i18n="nav.home">Главная</span></a><a href="catalog.html"><span data-i18n="nav.catalog">Каталог</span></a><a href="compare.html"><span data-i18n="nav.compare">Сравнение</span></a><a href="cart.html"><span data-i18n="nav.cart">Корзина</span></a><a href="contacts.html"><span data-i18n="nav.contacts">Контакты</span></a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/currency.js"></script>
+  <script src="js/compare.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/render.js"></script>
+  <script src="js/forms.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

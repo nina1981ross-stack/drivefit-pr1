@@ -1,0 +1,7 @@
+.env
+data
+.vs
+foto
+__pycache__
+*.pyc
+.git
